@@ -1,0 +1,17 @@
+# Dependências
+/node_modules
+
+# Build do Next.js
+/.next/
+/out/
+
+# Arquivos de ambiente (não versionar segredos)
+.env*
+!.env.example
+
+# Vercel
+.vercel
+
+# Sistema
+.DS_Store
+Thumbs.db
